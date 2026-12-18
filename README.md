@@ -56,6 +56,23 @@ cp -r sales-motion-diagnostic .claude/skills/
 The `name` and `description` frontmatter are what Claude uses to decide when to
 invoke it. Then: *"run the sales motion diagnostic on my product."*
 
+### opencode
+opencode supports the same `SKILL.md` format natively. Install it at either:
+```bash
+# project-level
+mkdir -p .opencode/skills && cp -r sales-motion-diagnostic .opencode/skills/
+# or global/user-level
+mkdir -p ~/.config/opencode/skills && cp -r sales-motion-diagnostic ~/.config/opencode/skills/
+```
+The skill **ID** comes from the directory name, so keep it `sales-motion-diagnostic`
+(lowercase kebab-case). opencode advertises any skill that has a `description` —
+this one does — so the model invokes it automatically, or a user can load it
+explicitly by typing `@sales-motion-diagnostic` in the prompt.
+
+Note: opencode also searches `~/.claude/skills` and `.claude/skills` (and
+`~/.agents/skills` / `.agents/skills`) for compatibility, so **if you already
+installed it for Claude Code, opencode picks it up with no extra step.**
+
 ### OpenAI (Assistants / GPTs / Responses API)
 The skill is a system prompt. Paste the body of `SKILL.md` (everything below the
 frontmatter) into your Assistant's **Instructions**, a custom GPT's
@@ -72,7 +89,7 @@ Set the rule to **Agent Requested** (or **Manual**) and use the frontmatter
 `description` as the rule description so Cursor fetches it on demand. Or append
 the body to your repo's `AGENTS.md`.
 
-### Open-core / any OSS agent (Continue, Cline, Aider, LangChain, Goose, custom)
+### Any other OSS / file-based agent (Continue, Cline, Aider, LangChain, Goose, custom)
 There is nothing platform-specific to strip. Load `SKILL.md` as:
 - a **system prompt** / preamble for the agent, or
 - a **retrieved document** your agent pulls in when the user's request matches

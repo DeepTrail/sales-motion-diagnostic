@@ -49,6 +49,20 @@ Pick the FIRST case that matches how you are running:
         ~/.claude/skills/<SKILL_NAME>/SKILL.md
     Write SKILL.md there verbatim, creating directories as needed.
 
+- opencode (you are the opencode agent, or a .opencode directory or
+  ~/.config/opencode exists): opencode supports the SKILL.md format natively.
+    * Project scope (preferred if inside a project):
+        ./.opencode/skills/<SKILL_NAME>/SKILL.md
+    * Global/user scope:
+        ~/.config/opencode/skills/<SKILL_NAME>/SKILL.md
+    Write SKILL.md there verbatim, creating directories as needed. The skill ID
+    is the directory name, so keep <SKILL_NAME> lowercase kebab-case
+    (sales-motion-diagnostic). Because the frontmatter has a `description`,
+    opencode advertises it automatically; a user can also load it with
+    `@<SKILL_NAME>`. Note: if it is already installed under ~/.claude/skills or
+    .claude/skills, opencode already finds it — in that case report
+    "already available to opencode via the Claude skills dir" and don't duplicate.
+
 - Cursor (a .cursor directory exists, or you are the Cursor agent):
     * Write the SKILL.md body (you MAY keep the frontmatter) to:
         ./.cursor/rules/<SKILL_NAME>.mdc
