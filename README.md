@@ -104,4 +104,7 @@ conversation, it runs on any chat-capable model.
 - Diagnostic framework and questions: Peter Giordano, *PLG Readiness Diagnostic*
   — https://petergiordano.github.io/plg-readiness/ · "The problem picks the
   motion."
-- Socratic method pattern: the structured Socratic-tutor agent-skill convention.
+- Socratic method pattern: in the spirit of the [`socratic-tutor`](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md)
+  skill from [Jane Street's `agent_skills`](https://github.com/janestreet/agent_skills)
+  — one question at a time, challenge the slogan, devil's advocate, no answer
+  until the user derives it — applied here to GTM diagnosis instead of tutoring.

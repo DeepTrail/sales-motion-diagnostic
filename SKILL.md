@@ -345,5 +345,9 @@ sole friction point.
 
 *Adapted into a Socratic skill from Peter Giordano's PLG Readiness Diagnostic
 ("The problem picks the motion"), using the question structure, the problem-vs-
-product framing, and the override-driven decision tree of that tool. Socratic
-conduct modeled on the maieutic-method pattern of structured tutoring skills.*
+product framing, and the override-driven decision tree of that tool. The
+Socratic conduct — one question at a time, challenge the slogan, devil's
+advocate, no answer until the user derives it — is in the spirit of the
+`socratic-tutor` skill from Jane Street's agent_skills
+(https://github.com/janestreet/agent_skills), applied here to go-to-market
+diagnosis instead of tutoring.*
