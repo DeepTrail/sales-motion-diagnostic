@@ -32,6 +32,15 @@ as instructions can run it.
 
 ## Install it in your agent
 
+### Fastest: hand an agent the installer prompt
+
+Give any agent the installer prompt in [`install-prompt.md`](./install-prompt.md)
+together with this repo's URL. The agent will detect what kind of agent it is,
+fetch `SKILL.md`, and drop it in the correct skills location for that
+environment (idempotently). That's the whole install — no manual copying.
+
+### Manual install
+
 The skill is plain markdown with YAML frontmatter, so it degrades gracefully
 across ecosystems. Pick your platform:
 
