@@ -99,6 +99,12 @@ conversation, it runs on any chat-capable model.
   advocate on confident answers, no answer until the user predicts it — is
   modeled on the maieutic pattern of structured Socratic-tutor skills.
 
+## License
+
+[MIT](./LICENSE) © 2026 DeepTrail. The attributions below credit the prior work
+this skill draws on; they are acknowledgements, not a transfer of anyone else's
+rights.
+
 ## Credit
 
 - Diagnostic framework and questions: Peter Giordano, *PLG Readiness Diagnostic*
